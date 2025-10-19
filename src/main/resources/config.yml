@@ -1,0 +1,53 @@
+##########################################
+#  PerWorldInventory configuration file  #
+##########################################
+
+#Worlds added here will not save or load players inventories
+disabled-world:
+  - "lobby2"
+  -
+# If true, the server will change player's gamemodes when entering a world
+# The gamemode set is configured in the worlds.yml file
+manage-gamemodes: false
+
+# True if PWI should set the respawn world when a player dies
+manage-death-respawn: false
+
+# All settings for players are here:
+player:
+  # Load players' inventory
+  inventory: true
+  # All options for player stats are here:
+  stats:
+    # Load if a player is able to fly
+    can-fly: true
+    # Load the player's display name
+    display-name: false
+    # Load a player's exhaustion level
+    exhaustion: true
+    # Load how much exp a player has
+    exp: true
+    # Load a player's hunger level
+    food: true
+    # Load if a player is flying
+    flying: true
+    # Load how much health a player has
+    health: true
+    # Load what level the player is
+    level: true
+    # Load all the potion effects of the player
+    potion-effects: true
+    # Load the saturation level of the player
+    saturation: true
+    # Load a player's fall distance
+    fall-distance: true
+    # Load the fire ticks a player has
+    fire-ticks: true
+    # Load the maximum amount of air a player can have
+    max-air: true
+    # Load the current remaining air a player has
+    remaining-air: true
+
+# Attempt to figure out which world a player last logged off in
+# and save/load the correct data if that world is different.
+load-data-on-join: false

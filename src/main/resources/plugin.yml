@@ -1,0 +1,4 @@
+name: PerWorldInventory
+version: '1.0.0'
+main: com.kammoun.perWorldInventory.Main
+api-version: '1.21'
